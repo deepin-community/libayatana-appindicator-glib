@@ -1,0 +1,9 @@
+Document: libayatana-appindicator-glib-doc
+Title: libayatana-appindicator-glib API documentation
+Author: Ayatana Indicators Team
+Abstract: This document describes the API of the libayatana-appindicator-glib library.
+Section: Programming/C
+
+Format: HTML
+Index: /usr/share/doc/libayatana-appindicator-glib-dev/AyatanaAppIndicatorGlib-2.0/index.html
+Files: /usr/share/doc/libayatana-appindicator-glib-dev/AyatanaAppIndicatorGlib-2.0/*

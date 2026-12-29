@@ -1,5 +1,38 @@
-template-repository (1.0-1) unstable; urgency=medium
+libayatana-appindicator-glib (2.0.3-1) unstable; urgency=medium
 
-  * Initial release
+  * New upstream release.
+  * debian/control:
+    + Drop Priority: field, bump Standards-Version: to 4.7.4.
+    + Use  in -dev package instead of hard-coding.
+    + Explicitly build-depend on gir1.2-*-dev packages.
+    + Drop obsolete B-D on libgirepository1.0-dev. (Closes: #1118855).
+  * debian/copyright:
+    + Update copyright attributions for debian/.
 
- -- Tsic404 <liuheng@deepin.org>  Sat, 28 Jan 2023 13:46:49 +0800
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 14 Jun 2026 16:08:43 +0200
+
+libayatana-appindicator-glib (2.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/watch:
+    + Start packaging official upstream release, not Git snapshots anymore.
+  * debian/upstream/signing-key.asc:
+    + Add file.
+  * debian/libayatana-appindicator-glib2.symbols:
+    + Update file.
+  * debian/copyright:
+    + Update FSF mailing address.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 15 Jun 2025 12:56:03 +0200
+
+libayatana-appindicator-glib (2.0.0~git20250307.66f8279-2) unstable; urgency=medium
+
+  * Re-upload source-only as is.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sun, 13 Apr 2025 15:39:52 +0200
+
+libayatana-appindicator-glib (2.0.0~git20250307.66f8279-1) unstable; urgency=medium
+
+  * Initial upload to Debian. (Closes: #1100170).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 07 Mar 2025 16:47:36 +0100
